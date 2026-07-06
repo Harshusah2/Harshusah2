@@ -100,8 +100,8 @@ Full Stack Developer • MERN Stack • Next.js • AI Integrations
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=social" />
+<img src="https://komarev.com/ghpvc/?username=Harshusah2&label=Profile+Views&color=0e75b6&style=flat" />
+<img src="https://img.shields.io/github/followers/Harshusah2?style=social" />
 </p>
 
 ---
@@ -116,12 +116,13 @@ Full Stack Developer • MERN Stack • Next.js • AI Integrations
 
 🚀 Passionate **Full Stack Developer** from India focused on building scalable, modern, and user-centric web applications.
 
-💼 Currently working as a **Full Stack Developer** at **Webitof Web Agency**, developing production-ready business applications, ERP/Billing systems, AI-powered platforms, and custom web solutions.
+💼 Currently working as a **Full Stack Developer** at **Webitof Web Agency**, developing production-ready business applications, ERP/Billing systems, AI-powered platforms, and custom web & appication solutions.
 
 ### 👨‍💻 I specialize in
 
 - ⚛️ MERN Stack Development
 - 🚀 Next.js & React.js
+- 📱 React Native & Flutter
 - 🔥 REST API Development
 - 🔐 Authentication & RBAC
 - 🤖 AI Integrations (OpenAI, Gemini & Vapi)
@@ -149,11 +150,11 @@ To build impactful software products that solve real-world business problems whi
 
 <p align="center">
 
-<a href="YOUR_PORTFOLIO">
+<a href="https://portfolio-website-eta-eosin.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/harsh-sahu-b11650257/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -161,7 +162,7 @@ To build impactful software products that solve real-world business problems whi
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/Harshusah2/">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -173,7 +174,7 @@ To build impactful software products that solve real-world business problems whi
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,firebase,tailwind,bootstrap,redux,vite,git,github,postman,npm,figma,vercel,netlify,gcp,vscode"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,flutter,nodejs,express,mongodb,firebase,tailwind,bootstrap,redux,vite,git,github,postman,npm,figma,stitch,vercel,netlify,gcp,vscode"/>
 
 </p>
 
@@ -181,7 +182,6 @@ To build impactful software products that solve real-world business problems whi
 
 # 🚀 Current Focus
 
-- 🧾 Enterprise Billing Software
 - 🤖 AI Powered Web Applications
 - 🌐 Modern Full Stack Development
 - 🔐 Secure Authentication Systems
@@ -191,6 +191,7 @@ To build impactful software products that solve real-world business problems whi
 
 ---
 
+<!--
 # 🚀 Featured Projects
 
 | Project | Description |
@@ -200,6 +201,7 @@ To build impactful software products that solve real-world business problems whi
 | 🎵 **Marvelous** | Music Streaming Platform |
 | 🛒 **Shopper** | MERN Stack E-Commerce Platform |
 | 🚖 **Galaxy Travelers** | Tours & Travels Booking Website |
+-->
 
 ---
 
@@ -207,15 +209,15 @@ To build impactful software products that solve real-world business problems whi
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Harshusah2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshusah2&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Harshusah2&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -225,7 +227,7 @@ To build impactful software products that solve real-world business problems whi
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshusah2&theme=tokyo-night&hide_border=true"/>
 
 </p>
 
@@ -235,7 +237,7 @@ To build impactful software products that solve real-world business problems whi
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Harshusah2&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15"/>
 
 </p>
 
@@ -245,7 +247,7 @@ To build impactful software products that solve real-world business problems whi
 
 <p align="center">
 
-<img src="https://github-contributor-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&limit=5&theme=tokyonight&combine_all_yearly_contributions=true"/>
+<img src="https://github-contributor-stats.vercel.app/api?username=Harshusah2&limit=5&theme=tokyonight&combine_all_yearly_contributions=true"/>
 
 </p>
 
@@ -255,7 +257,7 @@ To build impactful software products that solve real-world business problems whi
 
 <p align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/Harshusah2/Harshusah2/output/github-contribution-grid-snake-dark.svg"/>
 
 </p>
 
