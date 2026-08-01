@@ -146,6 +146,8 @@ To build impactful software products that solve real-world business problems whi
 
 ---
 
+<!-- =========================================
+
 # 🏆 GitHub Trophies
 
 <p align="center">
@@ -173,6 +175,8 @@ To build impactful software products that solve real-world business problems whi
 <img src="https://raw.githubusercontent.com/Harshusah2/Harshusah2/output/github-contribution-grid-snake-dark.svg"/>
 
 </p>
+
+========================================= -->
 
 ---
 
